@@ -1,0 +1,15 @@
+
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Hola Mundo</title>
+</head>
+<body>
+    <h1 th:text="${mensaje}"></h1>
+    <form action="/enviar" method="post">
+        <input type="text" name="nombre" placeholder="Escribe tu nombre" required />
+        <button type="submit">Enviar</button>
+    </form>
+</body>
+</html>
